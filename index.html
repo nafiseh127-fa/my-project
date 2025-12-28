@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SimpleFlow - Sign Up</title>
+
+  <!--CSS-->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- Left Section -->
+    <div class="left-panel">
+  <div class="image-card">
+
+    <!-- top-->
+    <div class="top-text">
+      <h1>Welcome to SimpleFlow</h1>
+      <p>Your Gateway to Effortless Management.</p>
+    </div>
+
+    <!-- bottom -->
+    <div class="bottom-text">
+      <h2>Seamless Collaboration</h2>
+      <p>Effortlessly work together with your team in real-time.</p>
+    </div>
+
+  </div>
+</div>
+
+
+
+    <!-- Right Section -->
+    <div class="right-panel">
+      <h2 class="logo">SimpleFlow</h2>
+
+      <form id="signupForm" novalidate>
+
+        <label>Username</label>
+        <input type="text" id="username" placeholder="Pick a Username">
+        <div class="error" id="usernameError"></div>
+
+        <label>Full Name</label>
+        <input type="text" id="fullname" placeholder="Enter Your Name">
+        <div class="error" id="fullnameError"></div>
+
+        <label>Email</label>
+        <input type="email" id="email" placeholder="Enter Your Email Address">
+        <div class="error" id="emailError"></divl>
+
+        <label>Password</label>
+        <input type="password" id="password" placeholder="Enter Password">
+        <div class="error" id="passwordError"></div>
+
+        <ul class="rules">
+          <li id="rule-strength" class="invalid">Password Strength: Weak</li>
+          <li id="rule-name" class="invalid">Cannot contain your name or email address</li>
+          <li id="rule-length" class="invalid">At least 8 characters</li>
+          <li id="rule-number" class="invalid">Contains a number or symbol</li>
+          <u1 class="rules">
+
+        </ul>
+
+        <button type="submit">Create Account</button>
+
+        <p class="success" id="successMsg">Account Created Successfully!</p>
+      </form>
+    </div>
+
+  </div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
